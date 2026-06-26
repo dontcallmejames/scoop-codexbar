@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.25.6",
+    "version": "0.25.8",
     "description": "See your AI coding-provider usage (Codex, Claude, Cursor, Gemini, Copilot) in the Windows tray. Tokens never leave your machine.",
     "homepage": "https://github.com/dontcallmejames/CodexBar-Windows",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dontcallmejames/CodexBar-Windows/releases/download/v0.25.6/CodexBar-Windows-0.25.6-win-x64.zip",
-            "hash": "772479dd03da6b87e12abe23856ee36a79eb9444e2176ec3811e3935f890ee38"
+            "url": "https://github.com/dontcallmejames/CodexBar-Windows/releases/download/v0.25.8/CodexBar-Windows-0.25.8-win-x64.zip",
+            "hash": "d296f2597c9a800f4d71350605d2ba67d6e92526a51646bf3f1bea71a1c11e00"
         }
     },
     "shortcuts": [
